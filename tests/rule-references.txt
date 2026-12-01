@@ -3494,3 +3494,13 @@ https://craigclouditpro.wordpress.com/2020/03/04/hunting-malicious-windows-defen
 https://github.com/nathan31337/Splunk-RCE-poc/
 http://www.solomonson.com/posts/2010-07-09-reading-eventviewer-command-line/
 https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-eventlog?view=powershell-5.1
+https://github.com/fortra/impacket/blob/33058eb2fde6976ea62e04bc7d6b629d64d44712/examples/smbexec.py#L286-L296
+https://ngrok.com/blog-post/new-ngrok-domains
+https://developers.google.com/admin-sdk/reports/v1/appendix/activity/admin-application-settings
+https://www.hexacorn.com/blog/2018/04/27/i-shot-the-sigverif-exe-the-gui-based-lolbin/
+https://www.fireeye.com/blog/threat-research/2020/01/saigon-mysterious-ursnif-fork.html
+https://github.com/pr0xylife/Pikabot/blob/7f7723a74ca325ec54c6e61e076acce9a4b20538/Pikabot_30.10.2023.txt
+https://thedfirreport.com/2023/10/30/netsupport-intrusion-results-in-domain-compromise/
+http://www.hexacorn.com/blog/2017/07/31/the-wizard-of-x-oppa-plugx-style/
+https://posts.specterops.io/lateral-movement-scm-and-dll-hijacking-primer-d2f61e8ab992
+https://learn.microsoft.com/en-us/microsoft-365/security/defender-endpoint/troubleshoot-microsoft-defender-antivirus?view=o365-worldwide#event-id-5001
